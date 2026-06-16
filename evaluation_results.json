@@ -1,0 +1,183 @@
+{
+  "intent": {
+    "accuracy": 0.85,
+    "precision": 0.9033333333333334,
+    "recall": 0.85,
+    "f1": 0.8492753623188406,
+    "avg_confidence": 0.8148530900478363,
+    "per_class": {
+      "ask_events": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9565217391304348,
+        "support": 12.0
+      },
+      "ask_hours": {
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9166666666666666,
+        "support": 12.0
+      },
+      "description": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 12.0
+      },
+      "directions": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9565217391304348,
+        "support": 12.0
+      },
+      "find_location": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1-score": 0.75,
+        "support": 12.0
+      },
+      "accuracy": 0.85,
+      "macro avg": {
+        "precision": 0.9033333333333333,
+        "recall": 0.85,
+        "f1-score": 0.8492753623188406,
+        "support": 60.0
+      },
+      "weighted avg": {
+        "precision": 0.9033333333333334,
+        "recall": 0.85,
+        "f1-score": 0.8492753623188406,
+        "support": 60.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        11,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        11,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  "vision": {
+    "error": "No test data"
+  },
+  "speech": {
+    "wer": 0.0,
+    "accuracy": 1.0,
+    "samples": 5,
+    "details": [
+      {
+        "expected": "Where is the library?",
+        "transcribed": "Where is the library?",
+        "wer": 0.0,
+        "correct": true
+      },
+      {
+        "expected": "What time does the cafeteria close?",
+        "transcribed": "What time does the cafeteria close?",
+        "wer": 0.0,
+        "correct": true
+      },
+      {
+        "expected": "Are there any events today?",
+        "transcribed": "Are there any events today?",
+        "wer": 0.0,
+        "correct": true
+      },
+      {
+        "expected": "How do I get to the computer lab?",
+        "transcribed": "How do I get to the computer lab?",
+        "wer": 0.0,
+        "correct": true
+      },
+      {
+        "expected": "Tell me about the student lounge",
+        "transcribed": "Tell me about the student lounge",
+        "wer": 0.0,
+        "correct": true
+      }
+    ]
+  },
+  "end_to_end": {
+    "intent_accuracy": 1.0,
+    "location_found_rate": 1.0,
+    "avg_response_time": 0.18743977546691895,
+    "results": [
+      {
+        "query": "Where is the library?",
+        "expected_intent": "find_location",
+        "predicted_intent": "find_location",
+        "intent_correct": true,
+        "location_found": true,
+        "response_time": 0.791651725769043,
+        "confidence": 0.9510905146598816
+      },
+      {
+        "query": "What time does cafeteria close?",
+        "expected_intent": "ask_hours",
+        "predicted_intent": "ask_hours",
+        "intent_correct": true,
+        "location_found": true,
+        "response_time": 0.03616166114807129,
+        "confidence": 0.9577861428260803
+      },
+      {
+        "query": "Events in auditorium",
+        "expected_intent": "ask_events",
+        "predicted_intent": "ask_events",
+        "intent_correct": true,
+        "location_found": true,
+        "response_time": 0.030125856399536133,
+        "confidence": 0.945487380027771
+      },
+      {
+        "query": "How to get to computer lab?",
+        "expected_intent": "directions",
+        "predicted_intent": "directions",
+        "intent_correct": true,
+        "location_found": true,
+        "response_time": 0.03727102279663086,
+        "confidence": 0.8991316556930542
+      },
+      {
+        "query": "Tell me about student lounge",
+        "expected_intent": "description",
+        "predicted_intent": "description",
+        "intent_correct": true,
+        "location_found": true,
+        "response_time": 0.04198861122131348,
+        "confidence": 0.911024808883667
+      }
+    ]
+  }
+}
